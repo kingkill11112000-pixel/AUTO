@@ -1,4 +1,4 @@
-project_id = "pxjebmhdropbidsvxply"
+project_id = "YOUR_PROJECT_ID"
 
 [functions.vehicle-diagnosis]
 verify_jwt = false
